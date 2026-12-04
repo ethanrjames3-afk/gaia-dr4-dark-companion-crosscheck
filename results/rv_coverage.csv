@@ -1,0 +1,127 @@
+source_id,survey,queried,n_rows_matched,status,n_rows_flag_ok
+4483329000943305344,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [31855]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+4483329000943305344,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+4483329000943305344,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+4483329000943305344,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+4483329000943305344,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+4483329000943305344,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+4483329000943305344,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+5256040690352632064,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [37346]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+5256040690352632064,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+5256040690352632064,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -61.9)",0
+5256040690352632064,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -61.9)",0
+5256040690352632064,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+5256040690352632064,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+5256040690352632064,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1850894135919411840,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [13151]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+1850894135919411840,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1850894135919411840,LAMOST LRS DR12 v2.0,yes,1,"ok; 1 row(s) within 10"" cone",1
+1850894135919411840,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1850894135919411840,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1850894135919411840,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1850894135919411840,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1162338825994552960,DESI DR1 (MWS VAC per-exposure),yes,0,"ok; candidate nside64 pixels [8258]; per-exposure files found: ['rvtab_spectra-main-bright-8258.fits', 'rvtab_spectra-main-dark-8258.fits']; coadd dirs: ['main/bright/8258', 'main/dark/8258']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead",0
+1162338825994552960,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1162338825994552960,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1162338825994552960,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1162338825994552960,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1162338825994552960,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1162338825994552960,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1339962382546739072,DESI DR1 (MWS VAC per-exposure),yes,0,"ok; candidate nside64 pixels [9521]; per-exposure files found: ['rvtab_spectra-main-bright-9521.fits', 'rvtab_spectra-main-dark-9521.fits']; coadd dirs: ['main/bright/9521', 'main/dark/9521']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead",0
+1339962382546739072,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1339962382546739072,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1339962382546739072,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1339962382546739072,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1339962382546739072,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1339962382546739072,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+3723361785181985280,DESI DR1 (MWS VAC per-exposure),yes,0,"ok; candidate nside64 pixels [26456]; per-exposure files found: ['rvtab_spectra-main-bright-26456.fits', 'rvtab_spectra-main-dark-26456.fits']; coadd dirs: ['main/bright/26456', 'main/dark/26456']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead",0
+3723361785181985280,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+3723361785181985280,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+3723361785181985280,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+3723361785181985280,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+3723361785181985280,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+3723361785181985280,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+4373465352415301632,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [31075]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+4373465352415301632,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+4373465352415301632,LAMOST LRS DR12 v2.0,yes,1,"ok; 1 row(s) within 10"" cone",1
+4373465352415301632,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+4373465352415301632,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+4373465352415301632,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+4373465352415301632,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+6687541573416724608,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [47517]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+6687541573416724608,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+6687541573416724608,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -39.8)",0
+6687541573416724608,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -39.8)",0
+6687541573416724608,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+6687541573416724608,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+6687541573416724608,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+5400670862165771008,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [38374]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+5400670862165771008,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+5400670862165771008,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -36.1)",0
+5400670862165771008,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -36.1)",0
+5400670862165771008,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+5400670862165771008,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+5400670862165771008,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+398878015123536000,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [2834]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+398878015123536000,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+398878015123536000,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+398878015123536000,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+398878015123536000,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+398878015123536000,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+398878015123536000,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+2820326936759269760,DESI DR1 (MWS VAC per-exposure),yes,0,"ok; candidate nside64 pixels [20039]; per-exposure files found: ['rvtab_spectra-main-bright-20039.fits', 'rvtab_spectra-main-dark-20039.fits']; coadd dirs: ['main/bright/20039', 'main/dark/20039']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead",0
+2820326936759269760,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+2820326936759269760,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+2820326936759269760,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+2820326936759269760,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+2820326936759269760,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+2820326936759269760,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1826472402163269120,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [12977]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+1826472402163269120,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1826472402163269120,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1826472402163269120,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1826472402163269120,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1826472402163269120,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1826472402163269120,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1976285499975087744,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [14042]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+1976285499975087744,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1976285499975087744,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1976285499975087744,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1976285499975087744,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1976285499975087744,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1976285499975087744,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+4274206214370247936,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [30370]; per-exposure files found: ['rvtab_spectra-main-backup-30370.fits']; coadd dirs: ['main/backup/30370']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+4274206214370247936,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+4274206214370247936,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+4274206214370247936,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+4274206214370247936,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+4274206214370247936,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+4274206214370247936,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+5805568321200905728,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [41251]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+5805568321200905728,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+5805568321200905728,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -73.6)",0
+5805568321200905728,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -73.6)",0
+5805568321200905728,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+5805568321200905728,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+5805568321200905728,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+5486406346493956096,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [38983]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+5486406346493956096,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+5486406346493956096,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -56.9)",0
+5486406346493956096,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -56.9)",0
+5486406346493956096,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+5486406346493956096,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+5486406346493956096,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+1319279645410447744,DESI DR1 (MWS VAC per-exposure),yes,0,"ok; candidate nside64 pixels [9374]; per-exposure files found: ['rvtab_spectra-main-backup-9374.fits', 'rvtab_spectra-main-bright-9374.fits', 'rvtab_spectra-main-dark-9374.fits']; coadd dirs: ['main/backup/9374', 'main/bright/9374', 'main/dark/9374']; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead",0
+1319279645410447744,GALAH (DR4 allspec + DR3 VAC RV),yes,0,"ok; 0 row(s) within 10"" box",0
+1319279645410447744,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1319279645410447744,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone",0
+1319279645410447744,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+1319279645410447744,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+1319279645410447744,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
+5870569352746779008,DESI DR1 (MWS VAC per-exposure),yes,0,ok; candidate nside64 pixels [41712]; per-exposure files found: none; coadd dirs: none; NOTE Astro Data Lab TAP (desi_dr1) unreachable (read timeouts x3) -> searched DESI public file server instead,0
+5870569352746779008,GALAH (DR4 allspec + DR3 VAC RV),yes,1,"ok; 1 row(s) within 10"" box",0
+5870569352746779008,LAMOST LRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -59.2)",0
+5870569352746779008,LAMOST MRS DR12 v2.0,yes,0,"ok; 0 row(s) within 10"" cone (LAMOST observes north of dec ~ -10 deg; star at dec -59.2)",0
+5870569352746779008,RAVE DR6,yes,0,"ok; 0 row(s) within 10""",0
+5870569352746779008,SDSS APOGEE (DR17 apogeeVisit + DR19 apogee_drp_allvisit),yes,0,"ok; 0 row(s) within 10"" box",0
+5870569352746779008,SDSS optical (SpecObjAll DR19 + spAll SDSS-V),yes,0,"ok; 0 row(s) within 10"" box",0
