@@ -1,0 +1,28 @@
+{
+ "title": "Independent cross-check of the oddball-worlds Gaia DR4 dark-companion candidate list",
+ "upload_type": "software",
+ "version": "0.1.0",
+ "access_right": "open",
+ "license": "cc-by-nc-4.0",
+ "creators": [
+  {
+   "name": "ethanrjames3-afk"
+  }
+ ],
+ "description": "<p>Independent cross-check of the Gaia DR4 dark-companion candidate list published in <a href=\"https://github.com/Antimatter543/oddball-worlds\">Antimatter543/oddball-worlds</a> (commit 1c0a945, MIT licence). The candidates, orbit refits and method are theirs.</p><ul><li>Catalogue-level reproduction with a separately written, pre-registered DR4 pipeline: companion masses agree within 1.3% for all 104 rows; the selection differences are explained.</li><li>Gaia RVS epoch velocities for 6687541573416724608 match the astrometric orbit (amplitude 0.972 &plusmn; 0.069 of the prediction), reproducing their published check with separate code (not a blind test).</li><li>Archival survey search (DESI, SDSS/APOGEE, LAMOST, GALAH, RAVE): no usable multi-epoch velocities for the 16 stars examined.</li><li>Nothing here confirms the nature of any companion.</li></ul><p>Licences: code MIT; Gaia-derived data CC BY-NC 3.0 IGO (ESA). Made with an AI coding assistant under the author's direction.</p>",
+ "keywords": [
+  "Gaia DR4",
+  "astrometric binaries",
+  "dark companions",
+  "radial velocities",
+  "reproduction",
+  "validation"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/Antimatter543/oddball-worlds",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ]
+}
