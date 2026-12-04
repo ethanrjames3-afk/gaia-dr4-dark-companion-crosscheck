@@ -1,5 +1,7 @@
 # Independent cross-check of a Gaia DR4 dark-companion candidate list
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24810178.svg)](https://doi.org/10.5281/zenodo.24810178)
+
 This repository independently checks the Gaia DR4 candidate list published by **[Antimatter543/oddball-worlds](https://github.com/Antimatter543/oddball-worlds)** (`results/gaia_bh/gaia_ns_candidates.csv`, commit `1c0a945`, MIT licence). That list covers normal low-mass stars whose unseen orbital companions have catalogue masses of about 1.4–5 solar masses. The candidates, the orbit refits and the method are theirs; please cite them first.
 
 The check uses a separately written, pre-registered DR4 pipeline run on 2026-12-03, whose final shortlist of 10 (after a post-hoc parallax correction) is entirely contained in their list. It also uses Gaia's own epoch radial velocities and a search of ground-based survey archives.
@@ -14,6 +16,13 @@ Full write-up: [VALIDATION.md](VALIDATION.md).
    - The free amplitude is 0.972 ± 0.069 of the prediction, the same as their reported 0.97 ± 0.07.
 4. **The faint candidates are untested.** The ground-based surveys (DESI, SDSS/APOGEE, LAMOST, GALAH, RAVE) hold no usable multi-epoch velocities for any of the 16 stars examined.
 5. **Nothing here confirms the nature of any companion.** That needs dedicated spectroscopic monitoring.
+
+## Citing
+Please cite [Antimatter543/oddball-worlds](https://github.com/Antimatter543/oddball-worlds) first: the candidates and method are theirs. To cite this check:
+
+> ethanrjames3-afk (2026). *Independent cross-check of the oddball-worlds Gaia DR4 dark-companion candidate list* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.24810179
+
+All versions: https://doi.org/10.5281/zenodo.24810178
 
 ## Contents
 - `VALIDATION.md`: the write-up.
